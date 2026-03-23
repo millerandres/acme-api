@@ -81,7 +81,7 @@ Dependencias del Proyecto
 
 ## Inicio Rápido
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/acme-supply-api.git
+git clone https://github.com/millerandres/acme-api.git
 cd acme-supply-api
 
 # 2. Compilar el proyecto
